@@ -1,3 +1,5 @@
+![Tampilan Ruby AI](public/page-ruby.png)
+
 # Ruby AI — Landing Page LDKM 2024
 
 Website statis murni **HTML, CSS, dan JavaScript** untuk memperkenalkan Ruby AI, inovasi fotografi UV blacklight. Berisi hero, layanan, video, artikel, profil anggota Kelompok RUBY, dan footer kontak.
